@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farhan AI Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="chat-container">
+    <header>
+      <h1>
+        <div class="ai-icon">🤖</div>
+        Farhan AI Assistant
+      </h1>
+      <div class="header-controls">
+        <button id="theme-toggle" class="control-btn" title="Toggle Theme">
+          🌙
+        </button>
+        <button id="clear-chat" class="control-btn" title="Clear Chat">
+          🗑️
+        </button>
+        <button id="settings-btn" class="control-btn" title="Settings">
+          ⚙️
+        </button>
+      </div>
+    </header>
+
+    <main id="chat-box">
+      <div class="welcome-message">
+        <h2>👋 Selamat datang!</h2>
+        <p>Saya Farhan AI, siap membantu Anda dengan berbagai pertanyaan dan tugas. Silakan mulai percakapan!</p>
+      </div>
+    </main>
+
+    <div class="chat-input">
+      <button id="voice-btn" class="voice-btn" title="Voice Input">
+        🎤
+      </button>
+      <input type="file" id="file-input" accept="image/*,.pdf,.txt,.docx" style="display: none;">
+      <button id="file-btn" class="file-btn" title="Upload File">
+        📁
+      </button>
+      <input type="text" id="user-input" placeholder="Ketik pesan Anda di sini..." autocomplete="off">
+      <button id="send-btn">
+        <svg class="send-icon" viewBox="0 0 24 24">
+          <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Voice Status Indicator -->
+    <div id="voice-status" class="voice-status hidden">
+      <div class="voice-animation">
+        <div class="voice-wave"></div>
+        <div class="voice-wave"></div>
+        <div class="voice-wave"></div>
+      </div>
+      <span>Mendengarkan...</span>
+    </div>
+
+    <!-- File Preview -->
+    <div id="file-preview" class="file-preview hidden">
+      <div class="file-info">
+        <span id="file-name"></span>
+        <button id="remove-file">❌</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
